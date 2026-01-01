@@ -1,0 +1,1 @@
+final String OpenWeatherAPIkey = "344cb79afa252e920176dffb6aecf642";//This is a free public API key intetionally exposed for learning purposes only. Do not use it in production apps., 
